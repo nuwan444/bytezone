@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ByteZone computer parts, gaming PCs and accessories.">
+  <title>ByteZone | PC Parts & Gaming Gear</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">FREE ISLANDWIDE DELIVERY ON ORDERS OVER Rs. 50,000 <span>•</span> 1 YEAR STORE WARRANTY</div>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-icon">B</span> BYTEZONE<span class="brand-dot">.</span></a>
+    <nav id="navMenu">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#builds">PC Builds</a><a href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="cart-btn" id="cartBtn">Cart <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+  <div class="search-bar" id="searchBar"><input id="searchInput" placeholder="Search CPU, GPU, RAM, SSD..."><button id="searchClose">✕</button></div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="pill"><span></span> BUILT FOR PERFORMANCE</div>
+        <h1>Your next level<br>starts <em>here.</em></h1>
+        <p>Discover high-performance components, premium gaming gear and custom PC builds made for your play, work and creativity.</p>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#shop">Shop components <b>↗</b></a><a class="btn btn-ghost" href="#builds">Explore PC builds</a></div>
+        <div class="hero-trust"><div><strong>500+</strong><small>Happy customers</small></div><div><strong>100%</strong><small>Genuine products</small></div><div><strong>Expert</strong><small>Build support</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1200&q=85" alt="Custom gaming computer with RGB lighting">
+        <div class="hero-image-overlay"></div>
+        <div class="hero-caption"><span>FEATURED SETUP</span><b>Ultimate RGB Gaming PC</b><small>Performance meets style</small></div>
+        <div class="floating-spec"><span>GEFORCE RTX</span><b>READY TO GAME</b><small>High FPS • 4K Ready</small></div>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div><span class="perk-icon">🚚</span><div><b>Islandwide delivery</b><small>Safe & fast shipping</small></div></div>
+      <div><span class="perk-icon">🛡️</span><div><b>Warranty support</b><small>Shop with confidence</small></div></div>
+      <div><span class="perk-icon">⚙️</span><div><b>Custom PC builds</b><small>Built to your needs</small></div></div>
+      <div><span class="perk-icon">💬</span><div><b>Expert advice</b><small>We help you choose</small></div></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-top"><div><div class="kicker">OUR COLLECTION</div><h2>Popular <em>products</em></h2><p>Reliable components for your next build.</p></div>
+        <div class="filters"><button class="filter active" data-filter="all">All products</button><button class="filter" data-filter="cpu">CPU</button><button class="filter" data-filter="gpu">Graphics</button><button class="filter" data-filter="memory">Memory</button><button class="filter" data-filter="gear">Gear</button></div>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-category="cpu" data-name="AMD Ryzen 7 7800X3D Processor">
+          <div class="product-photo"><span class="tag">BEST SELLER</span><button class="heart" aria-label="Favorite">♡</button><img src="https://images.unsplash.com/photo-1591799264318-7e6ef8dbf6b7?auto=format&fit=crop&w=700&q=80" alt="Computer processor CPU"></div>
+          <div class="product-info"><small>PROCESSOR</small><h3>AMD Ryzen 7 7800X3D</h3><div class="rating">★★★★★ <span>(24 reviews)</span></div><div class="buy-row"><b>Rs. 129,900</b><button class="add" data-name="AMD Ryzen 7 7800X3D">＋</button></div></div>
+        </article>
+        <article class="product" data-category="gpu" data-name="NVIDIA GeForce RTX 4070 Graphics Card">
+          <div class="product-photo"><span class="tag purple">GAMING PICK</span><button class="heart" aria-label="Favorite">♡</button><img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=700&q=80" alt="Graphics card">
+          </div><div class="product-info"><small>GRAPHICS CARD</small><h3>GeForce RTX 4070 12GB</h3><div class="rating">★★★★★ <span>(18 reviews)</span></div><div class="buy-row"><b>Rs. 249,900</b><button class="add" data-name="GeForce RTX 4070">＋</button></div></div>
+        </article>
+        <article class="product" data-category="memory" data-name="Corsair 32GB DDR5 RGB RAM">
+          <div class="product-photo"><span class="tag">RGB SERIES</span><button class="heart" aria-label="Favorite">♡</button><img src="https://images.unsplash.com/photo-1562976540-1502c214e1ba?auto=format&fit=crop&w=700&q=80" alt="RAM memory module">
+          </div><div class="product-info"><small>MEMORY</small><h3>Corsair 32GB DDR5 RGB</h3><div class="rating">★★★★★ <span>(31 reviews)</span></div><div class="buy-row"><b>Rs. 39,900</b><button class="add" data-name="Corsair 32GB DDR5 RGB">＋</button></div></div>
+        </article>
+        <article class="product" data-category="gear" data-name="RGB Mechanical Gaming Keyboard">
+          <div class="product-photo"><span class="tag purple">GAMER GEAR</span><button class="heart" aria-label="Favorite">♡</button><img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=80" alt="Mechanical gaming keyboard">
+          </div><div class="product-info"><small>KEYBOARD</small><h3>RGB Mechanical Keyboard</h3><div class="rating">★★★★★ <span>(15 reviews)</span></div><div class="buy-row"><b>Rs. 18,500</b><button class="add" data-name="RGB Mechanical Keyboard">＋</button></div></div>
+        </article>
+        <article class="product" data-category="memory" data-name="Samsung 990 Pro 1TB NVMe SSD">
+          <div class="product-photo"><span class="tag">FAST STORAGE</span><button class="heart" aria-label="Favorite">♡</button><img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=700&q=80" alt="Solid state drive storage">
+          </div><div class="product-info"><small>STORAGE</small><h3>Samsung 990 Pro 1TB SSD</h3><div class="rating">★★★★★ <span>(20 reviews)</span></div><div class="buy-row"><b>Rs. 34,900</b><button class="add" data-name="Samsung 990 Pro 1TB SSD">＋</button></div></div>
+        </article>
+        <article class="product" data-category="gear" data-name="Wireless Gaming Mouse">
+          <div class="product-photo"><span class="tag purple">PRO GEAR</span><button class="heart" aria-label="Favorite">♡</button><img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=700&q=80" alt="Gaming computer mouse">
+          </div><div class="product-info"><small>MOUSE</small><h3>Wireless Gaming Mouse</h3><div class="rating">★★★★★ <span>(12 reviews)</span></div><div class="buy-row"><b>Rs. 12,900</b><button class="add" data-name="Wireless Gaming Mouse">＋</button></div></div>
+        </article>
+      </div>
+      <p class="note">Demo project: product names, prices, ratings and image links are sample content.</p>
+    </section>
+
+    <section class="build-banner" id="builds"><div class="build-text"><div class="kicker">YOUR DREAM. OUR BUILD.</div><h2>Ready-made parts.<br><em>Custom-built power.</em></h2><p>Need a complete gaming or workstation PC? Choose your budget and we’ll help you plan the perfect setup.</p><a href="#contact" class="btn btn-primary">Plan my PC build ↗</a></div><img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1000&q=85" alt="Gaming and computer workstation setup"></section>
+
+    <section class="newsletter" id="about"><div><div class="kicker">BYTEZONE COMMUNITY</div><h2>Stay ahead of the <em>game.</em></h2><p>Get updates about new gear, deals and PC build inspiration.</p></div><form id="newsletterForm"><input type="email" placeholder="Enter your email address" required><button class="btn btn-primary">Subscribe ↗</button></form></section>
+    <section class="contact" id="contact"><h2>Let's build your <em>setup.</em></h2><p>Questions about parts or a custom PC? Reach out to our demo store.</p><a class="btn btn-ghost" href="mailto:hello@bytezone.example">hello@bytezone.example</a></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-icon">B</span> BYTEZONE<span class="brand-dot">.</span></a><span>Computer parts • Gaming gear • Custom builds</span><small>© 2026 ByteZone Demo Store</small></footer>
+  <div class="toast" id="toast">Added to cart</div>
+  <script src="script.js"></script>
+</body>
+</html>
